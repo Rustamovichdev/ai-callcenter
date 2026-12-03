@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ai-callcenter.uz — Biznesingiz uchun AI yordamchi</title>
+  <meta name="description" content="Telegram va Instagram AI bot, avtomatik javob, qo‘ng‘iroqlarni qayta ishlash, hujjat tahlili, CRM integratsiyasi va savdo statistikasi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Yuqori panel -->
+  <header class="top" id="top">
+    <a class="logo" href="#bot"><b class="mark"></b>ai-callcenter<span>.uz</span></a>
+    <nav class="links" aria-label="Asosiy">
+      <a href="#bot">Bot</a>
+      <a href="#calls">Qo‘ng‘iroq</a>
+      <a href="#crm">CRM</a>
+      <a href="#stats">Statistika</a>
+    </nav>
+    <a class="btn hot" href="https://t.me/" target="_blank" rel="noopener"><i class="live"></i>Bog‘lanish</a>
+  </header>
+
+  <!-- Yon navigatsiya (6 bo‘lim) -->
+  <nav class="dots" aria-label="Bo‘limlar">
+    <a href="#bot" data-label="Telegram va Instagram bot"></a>
+    <a href="#reply" data-label="Avtomatik javob"></a>
+    <a href="#calls" data-label="Qo‘ng‘iroqlar"></a>
+    <a href="#docs" data-label="Hujjatlar tahlili"></a>
+    <a href="#crm" data-label="CRM integratsiyasi"></a>
+    <a href="#stats" data-label="Statistika"></a>
+  </nav>
+
+  <main>
+
+    <!-- 1. Telegram va Instagram AI bot -->
+    <section id="bot" class="sec">
+      <div class="copy">
+        <p class="tag">Telegram va Instagram</p>
+        <h1>Mijoz yozadi, bot javob beradi.</h1>
+        <p class="lead">Telegram va Instagram’dagi yozishmalarni AI bot yuritadi: narxni aytadi, savollarga javob beradi, buyurtmani qabul qiladi. Siz faqat natijani ko‘rasiz.</p>
+      </div>
+      <div class="demo">
+        <div class="tabs" role="tablist">
+          <button class="tab on" data-ch="tg">Telegram</button>
+          <button class="tab" data-ch="ig">Instagram</button>
+        </div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 2. Avtomatik mijozlarga javob berish -->
+    <section id="reply" class="sec flip">
+      <div class="copy">
+        <p class="tag">Avtomatik javob</p>
+        <h2>Savolga javob bir soniyada.</h2>
+        <p class="lead">Kechasi ham, dam olish kunlari ham. Bot tez-tez beriladigan savollarga o‘zi javob beradi, murakkab holatni esa xodimingizga uzatadi.</p>
+      </div>
+      <div class="demo">
+        <ul class="inbox">
+          <li><span class="q">Ish vaqtingiz qanday?</span><span class="chip ok">0,8 s</span></li>
+          <li><span class="q">Yetkazib berish narxi qancha?</span><span class="chip ok">1,1 s</span></li>
+          <li><span class="q">Buyurtmam qayerda?</span><span class="chip ok">0,9 s</span></li>
+          <li><span class="q">Pulni qaytarmoqchiman</span><span class="chip hand">Xodimga uzatildi</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. AI orqali qo‘ng‘iroqlarni qayta ishlash -->
+    <section id="calls" class="sec">
+      <div class="copy">
+        <p class="tag">Qo‘ng‘iroqlar</p>
+        <h2>Har bir qo‘ng‘iroq eshitiladi va yoziladi.</h2>
+        <p class="lead">AI ovozni matnga aylantiradi, mijoz nima so‘raganini aniqlaydi va qisqa xulosa tayyorlaydi. Qo‘ng‘iroqni qayta tinglash shart emas.</p>
+      </div>
+      <div class="demo">
+        <div class="wave" id="wave" aria-hidden="true"></div>
+        <div class="script">
+          <p><b>Mijoz:</b> Ertaga soat 15:00 ga yozilmoqchiman.</p>
+          <p><b>AI:</b> Albatta, ertaga 15:00 bo‘sh. Ismingizni ayting.</p>
+          <p class="sum"><b>Xulosa:</b> Ertaga 15:00 ga yozilish. Ism kutilmoqda.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Hujjatlarni avtomatik tahlil qilish -->
+    <section id="docs" class="sec flip">
+      <div class="copy">
+        <p class="tag">Hujjatlar</p>
+        <h2>Hujjatni yuklang, kerakli ma’lumot tayyor.</h2>
+        <p class="lead">Shartnoma, hisob-faktura yoki ariza: AI matnni o‘qib, summa, sana va tomonlarni ajratib beradi. Qo‘lda kiritish kerak emas.</p>
+      </div>
+      <div class="demo docs-demo">
+        <div class="paper" aria-hidden="true">
+          <i></i><i></i><i class="s"></i><i></i><i></i><i class="s"></i><i></i>
+          <div class="scan"></div>
+        </div>
+        <div class="fields">
+          <span class="chip">Sana: 12.03.2026</span>
+          <span class="chip">Summa: 8 400 000 so‘m</span>
+          <span class="chip">Tomon: “Nur Savdo” MChJ</span>
+          <span class="chip">Muddat: 30 kun</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CRM bilan AI integratsiyasi -->
+    <section id="crm" class="sec">
+      <div class="copy">
+        <p class="tag">CRM integratsiyasi</p>
+        <h2>Har bir suhbat CRM’ga o‘zi tushadi.</h2>
+        <p class="lead">AI mijozni topadi yoki yangisini yaratadi, buyurtmani yozadi va keyingi vazifani belgilaydi. amoCRM, Bitrix24 va boshqa tizimlar bilan ishlaydi.</p>
+      </div>
+      <div class="demo crm-demo">
+        <div class="hub">AI</div>
+        <div class="nodes">
+          <span>Yangi lid</span>
+          <span>Buyurtma</span>
+          <span>To‘lov holati</span>
+          <span>Eslatma</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Savdo va mijozlar statistikasi -->
+    <section id="stats" class="sec flip">
+      <div class="copy">
+        <p class="tag">Statistika</p>
+        <h2>Savdo qayerda o‘sayotganini ko‘ring.</h2>
+        <p class="lead">AI barcha suhbat va buyurtmalarni tahlil qiladi: qaysi mahsulot ko‘p so‘ralyapti, mijozlar nimaga e’tiroz bildiryapti, qaysi kanal ko‘proq sotyapti.</p>
+        <a class="btn big" href="https://t.me/" target="_blank" rel="noopener">Bepul maslahat olish</a>
+      </div>
+      <div class="demo">
+        <div class="kpi"><strong data-count="38">0</strong><span>% ko‘proq takroriy mijoz</span></div>
+        <div class="bars" aria-hidden="true">
+          <i style="--h:35%"></i><i style="--h:48%"></i><i style="--h:42%"></i>
+          <i style="--h:63%"></i><i style="--h:71%"></i><i style="--h:90%"></i>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Telegram bot</span><span>Instagram bot</span><span>Avtomatik javob</span><span>AI qo‘ng‘iroq</span><span>CRM</span><span>Statistika</span>
+        <span>Telegram bot</span><span>Instagram bot</span><span>Avtomatik javob</span><span>AI qo‘ng‘iroq</span><span>CRM</span><span>Statistika</span>
+      </div>
+    </div>
+    <div class="foot">
+      <div>
+        <p class="foot-title">Biznesingizni AI bilan tezlashtiring.</p>
+        <a class="btn hot big2" href="https://t.me/" target="_blank" rel="noopener"><i class="live"></i>Telegramda yozish</a>
+      </div>
+      <div class="foot-links">
+        <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:info@ai-callcenter.uz">info@ai-callcenter.uz</a>
+      </div>
+    </div>
+    <p class="copy-r">© 2026 ai-callcenter.uz</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
